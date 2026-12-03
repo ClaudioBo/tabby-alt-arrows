@@ -1,0 +1,26 @@
+{
+  "name": "tabby-alt-arrows",
+  "version": "1.0.0",
+  "description": "Make Alt+Up/Down send real Alt sequences in Tabby, so byobu/tmux M-Up/M-Down bindings work",
+  "keywords": [
+    "tabby-plugin",
+    "byobu",
+    "tmux",
+    "keyboard",
+    "alt"
+  ],
+  "main": "dist/index.js",
+  "files": [
+    "dist"
+  ],
+  "author": "Claudio Bo",
+  "license": "GPL-3.0-or-later",
+  "homepage": "https://github.com/ClaudioBo/tabby-alt-arrows#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ClaudioBo/tabby-alt-arrows.git"
+  },
+  "bugs": {
+    "url": "https://github.com/ClaudioBo/tabby-alt-arrows/issues"
+  }
+}
